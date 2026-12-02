@@ -1,95 +1,36 @@
-# Goutham Reddy Portfolio Website
+# Goutham Reddy — Multi-Cloud DevOps Portfolio
 
-A static portfolio website deployed on Amazon S3 using AWS Static Website Hosting.
+A responsive personal portfolio built with HTML, CSS and vanilla JavaScript.
 
-## Project Overview
+## Sections
+- Introduction and contact links
+- About and education
+- Technical skills
+- Three featured projects
+- Proof-of-concept work and training
+- Certifications and education
+- Contact details
 
-This project is a personal portfolio website hosted as a static website using Amazon S3. The website showcases my profile, skills, projects, and contact information.
+## Run locally
+1. Download and extract this repository.
+2. Open `index.html` in a browser, or use the VS Code Live Server extension.
+3. No build step or package installation is required.
 
-The project demonstrates deploying a static web application on AWS using S3 Static Website Hosting with public access configuration.
+## Deploy to Amazon S3
+This is a static website:
+1. Create or select an S3 bucket configured for static website hosting.
+2. Upload `index.html`, `style.css` and `script.js` to the bucket root.
+3. Configure the bucket's website hosting and access policy according to your intended public-access setup.
+4. Open the S3 website endpoint and test the page on desktop and mobile.
+5. For HTTPS and a custom domain, use CloudFront with an appropriate origin configuration and Route 53 if required.
 
-## Technologies Used
+## Before publishing
+- Check every link and confirm the linked project repositories are public.
+- Add a PDF resume only if you want a download button; no resume PDF is included in this starter.
+- Confirm that all listed skills and project details accurately reflect your own work.
+- Add project screenshots or architecture diagrams only where you have genuine images to share.
 
-- HTML5
-- CSS3
-- JavaScript
-- Amazon S3
-- AWS Static Website Hosting
-
-## Project Structure
-
-gouthamreddy-portfolio
-
-├── index.html  
-├── style.css  
-├── script.js  
-├── documentation  
-│   └── screenshots  
-└── README.md
-
-## AWS Deployment Steps
-
-1. Created an Amazon S3 bucket for hosting the portfolio website.
-2. Uploaded website files to the S3 bucket.
-3. Enabled S3 Static Website Hosting.
-4. Configured public access settings.
-5. Added a bucket policy to allow public read access.
-6. Tested the website using the S3 website endpoint.
-
-## AWS Architecture
-
-The portfolio website is hosted using Amazon S3 Static Website Hosting.
-
-Architecture flow:
-
-User Browser  
-↓  
-Amazon S3 Static Website Hosting  
-↓  
-HTML, CSS, JavaScript files stored in S3 Bucket
-
-AWS Services Used:
-
-- Amazon S3 for static website hosting
-- S3 Bucket Policy for public access
-- S3 Website Endpoint for hosting URL
-
-## Deployment Screenshots
-
-### 1. S3 Dashboard
-![S3 Dashboard](documentation/screenshots/01-s3-dashboard.png)
-
-### 2. Bucket Created
-![Bucket Created](documentation/screenshots/02-bucket-created.png)
-
-### 3. Files Uploaded
-![Files Uploaded](documentation/screenshots/03-files-uploaded.png)
-
-### 4. Website Settings Edited
-![Website Settings](documentation/screenshots/04-website-hosting-settings-edited.png)
-
-### 5. Static Website Enabled
-![Static Website Enabled](documentation/screenshots/05-static-website-enabled.png)
-
-### 6. Bucket Policy
-![Bucket Policy](documentation/screenshots/06-bucket-policy.png)
-
-### 7. Live Website
-![Live Website](documentation/screenshots/07-live-website.png)
-
-
-## Live Website
-
-The portfolio website is deployed and accessible through the Amazon S3 Static Website endpoint.
-
-Live URL:
-
-http://gouthamreddy-portfolio-2026.s3-website-us-west-2.amazonaws.com
-
-
-## Future Improvements
-
-- Add a custom domain using Amazon Route 53.
-- Enable HTTPS using Amazon CloudFront.
-- Improve website performance and optimization.
-- Add more projects and features.
+## Contact
+- Email: sukkametigouthamreddy@gmail.com
+- LinkedIn: https://www.linkedin.com/in/goutham-reddy06
+- GitHub: https://github.com/Goutham-id06
